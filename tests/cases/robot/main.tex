@@ -1,0 +1,23 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs}
+\graphicspath{{art/}}
+\title{Paired Terminal Errors in Four Synthetic Scenarios}
+\author{\IEEEauthorblockN{Anonymous}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare two columns of synthetic terminal errors for four fixed scenarios.
+Mean absolute terminal error is 12 mm for the baseline and 10 mm for the variant.
+One scenario worsens. No physical robot was tested.
+\end{abstract}
+\section{Question and protocol}
+Do the four supplied pairs show a uniform reduction?
+Each row represents a distinct scenario, not a time step.
+For baseline and variant errors $b_i$ and $v_i$ in millimetres,
+we use the signed difference
+\begin{equation}\label{eq:delta}
+  d_i=v_i-b_i.
+\end{equation}
+Each scenario receives equal weight.
+\input{results}
+\end{document}

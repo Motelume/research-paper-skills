@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研图表制作"
+  short_description: "用有来源的数据制作可复现的科研图表，检查图注、统计口径与印刷效果"
+  default_prompt: "请用 $assignment-paper-figure-generation 根据指定数据绘制对比图并检查单栏显示效果。"

@@ -1,0 +1,19 @@
+{
+  "records": {
+    "10.1115/1.3662552": {
+      "doi": "10.1115/1.3662552",
+      "title": "A New Approach to Linear Filtering and Prediction Problems",
+      "authors": [
+        {
+          "family": "Kalman",
+          "given": "R. E."
+        }
+      ],
+      "year": "1960",
+      "venue": "Journal of Basic Engineering",
+      "notices": [],
+      "url": "https://doi.org/10.1115/1.3662552",
+      "checked_utc": "2026-12-22T13:54:45.710129+00:00"
+    }
+  }
+}

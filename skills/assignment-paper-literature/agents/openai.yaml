@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献检索与引文核验"
+  short_description: "检索科研文献，核对书目元数据与逐句支持关系，提炼相关工作和研究空白"
+  default_prompt: "请用 $assignment-paper-literature 检查引用，分列元数据冲突、无法核验项和原文支持位置。"

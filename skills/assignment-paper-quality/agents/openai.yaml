@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文审查与修回"
+  short_description: "核对科研论证与投稿要求，编译检查版面，模拟评审和逐条复核修回内容"
+  default_prompt: "请用 $assignment-paper-quality 只读审查这篇稿件，按证据列出投稿阻塞项与修订建议。"

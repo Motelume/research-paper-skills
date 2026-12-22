@@ -1,0 +1,24 @@
+\documentclass{article}
+\usepackage{amsmath,amsfonts}
+\title{A Scalar Contraction Example}
+\author{Anonymous}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+This fictional typesetting fixture illustrates the difference between
+a conditional mathematical statement and a hardware claim.
+\end{abstract}
+\section{Assumption and result}
+Assume $x_0\in\mathbb{R}$ and a constant scalar $a$ with $|a|<1$.
+Consider the undisturbed recurrence
+\begin{equation}\label{eq:step}
+x_{k+1}=a x_k,\qquad k=0,1,\ldots
+\end{equation}
+Then $x_k$ converges to zero from every finite initial value.
+\section{Proof and boundary}
+Iterating \eqref{eq:step} gives $x_k=a^k x_0$ by induction.
+Since $|a|^k$ tends to zero, so does $|x_k|$.
+For $a=1$ and $x_0\ne0$ the state is constant and nonzero.
+The result does not address disturbances or physical hardware.
+\end{document}

@@ -1,0 +1,33 @@
+\section{Results}
+Table~\ref{tab:means} summarizes the four pairs.
+Using (\ref{eq:delta}), the differences are $-3,-1,+1,-5$ mm.
+Figure~\ref{fig:pairs} shows the exception in scenario 3.
+The changes in scenarios 2 and 3 cancel. The remaining two
+account for the entire 2 mm reduction in the mean.
+\section{Limits}
+This layout fixture uses artificial values. Scenario selection is fixed,
+so no population-level claim, stability guarantee or hardware inference follows.
+\newpage
+\begin{table}[!t]
+\caption{Synthetic terminal errors and paired differences in mm}
+\label{tab:means}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Scenario & Baseline & Variant & Difference\\
+\midrule
+1 & 10 & 7 & $-3$\\
+2 & 11 & 10 & $-1$\\
+3 & 12 & 13 & $+1$\\
+4 & 15 & 10 & $-5$\\
+\midrule
+Mean & 12 & 10 & $-2$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=84mm]{figure}
+\caption{Paired synthetic errors. Each vertical segment connects the two conditions for one scenario. Lower is better.}
+\label{fig:pairs}
+\end{figure}

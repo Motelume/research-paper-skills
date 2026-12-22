@@ -1,0 +1,42 @@
+# Private research materials and local state
+.paper-workflow/
+.env
+.env.*
+*.key
+*.pem
+/data/
+/manuscript/
+/logs/
+/outputs/
+/private/
+/backup*/
+/artifacts/
+/build/
+/paper-skills-test*/
+
+# Python and local tools
+__pycache__/
+*.py[cod]
+.venv/
+.mplconfig/
+mpl-config/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# TeX and run artifacts
+*.aux
+*.bcf
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.run.xml
+*.synctex.gz
+*.toc
+*.zip

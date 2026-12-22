@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研论文写作与交接"
+  short_description: "面向正式期刊与会议的论文写作、研究证据追溯、实验复核和跨会话续写"
+  default_prompt: "请用 $assignment-paper-workflow 依据指定材料完成方法、结果与讨论，核对来源并保留交接记录。"

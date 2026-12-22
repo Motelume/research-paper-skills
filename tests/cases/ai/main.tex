@@ -1,0 +1,24 @@
+\documentclass{article}
+\usepackage[backend=biber,style=numeric]{biblatex}
+\addbibresource{refs.bib}
+\title{A Split Audit for a Synthetic Learning Benchmark}
+\author{Anonymous}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A synthetic split contains one shared subject. We report the overlap
+before any model evaluation. No accuracy was measured.
+\end{abstract}
+\section{Scope}
+We use linear filtering as a bibliographic example \parencite{kf}.
+The citation identifies the topic and provides no evidence for our split.
+\section{Unit of analysis}
+The fictional training IDs are $\{1,2,3\}$ and test IDs are $\{3,4\}$.
+Their intersection is $\{3\}$. Subject-disjoint evaluation would require
+a revised split before fitting a model.
+\section{Limitation}
+The overlap establishes a protocol problem only. Its effect on predictive
+accuracy has not been tested.
+\printbibliography
+\end{document}
